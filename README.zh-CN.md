@@ -1,6 +1,10 @@
 # document-skill
 
 [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/songoao25/document-skill?style=flat)](https://github.com/songoao25/document-skill/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/songoao25/document-skill?style=flat)](https://github.com/songoao25/document-skill/forks)
+[![Last commit](https://img.shields.io/github/last-commit/songoao25/document-skill?style=flat)](https://github.com/songoao25/document-skill/commits/main)
+[![Issues](https://img.shields.io/github/issues/songoao25/document-skill?style=flat)](https://github.com/songoao25/document-skill/issues)
 
 [English](README.md) | **简体中文**
 
