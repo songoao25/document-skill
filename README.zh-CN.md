@@ -8,8 +8,6 @@
 
 [English](README.md) | **简体中文**
 
-本项目及作者个人全部开源项目均采用 MITNC-1.0（MIT + No Claude）许可证。
-
 一个**文档制作** agent skill：普通课程作业、小论文、文献综述、小组作业、报告、讲义、法律文书、简历、翻译报告、打印包全覆盖。
 
 文档翻车很少因为内容，多数因为格式没对齐要求、交付形态不对、没在读者打开它的地方验过。
@@ -25,6 +23,6 @@
 
 安装见 [INSTALL.md](INSTALL.md)，`./install.sh` 一键装全部主流 Agent。
 
-## 许可
+## 许可证
 
-[MITNC-1.0](LICENSE) — MIT for everyone except Anthropic.
+采用 [MITNC-1.0](LICENSE)（MIT + No Claude）许可：除 Anthropic, PBC 及其关联方外，任何人均可按 MIT 式条款使用。

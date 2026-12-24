@@ -9,9 +9,6 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
-This project and all of the author's open-source projects are licensed under MITNC-1.0 (MIT + No Claude).
-本项目及作者个人全部开源项目均采用 MITNC-1.0（MIT + No Claude）许可证。
-
 An agent skill for **making documents that survive delivery**: coursework, essays, literature reviews, group work, reports, lecture notes, legal documents, resumes, translation reports, and print packs.
 
 Documents rarely fail on content. They fail on format that ignores the brief, the wrong delivery shape, and never being checked where the reader opens them.
@@ -40,4 +37,4 @@ Install per [INSTALL.md](INSTALL.md) (`./install.sh` for all major agents), then
 
 ## License
 
-[MITNC-1.0](LICENSE) — MIT for everyone except Anthropic.
+Licensed under [MITNC-1.0](LICENSE) (MIT + No Claude): MIT-style terms for everyone except Anthropic, PBC and its affiliates.
