@@ -35,6 +35,18 @@ Install per [INSTALL.md](INSTALL.md) (`./install.sh` for all major agents), then
 - `scripts/audit_docx.py` — placeholder / strikethrough / count machine check (stdlib only)
 - `examples/` — fictional examples
 
+## Community contributions
+
+<!-- COMMUNITY-CREDITS:START -->
+
+Thank you to everyone who has helped through code, reports, testing, ideas and thoughtful questions. Useful work can be recognized even when the original PR was not merged; these are not Git commit-author statistics.
+
+No external contribution credits have been verified for this record yet. Useful issues and pull requests are welcome.
+
+[Contribution records & evidence](CONTRIBUTORS.md) · [Contributing guide](CONTRIBUTING.md)
+
+<!-- COMMUNITY-CREDITS:END -->
+
 ## License
 
 Licensed under [MITNC-1.0](LICENSE) (MIT + No Claude): MIT-style terms for everyone except Anthropic, PBC and its affiliates.
